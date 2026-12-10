@@ -312,6 +312,24 @@
       "acquisitionRouteDescription": "培育"
     },
     {
+      "id": "item-exchange-event-quiz-001-01-a",
+      "name": "Q1回答A「500万次」",
+      "description": "「自信满满☆年末初星问答！」Q1的答题道具\n题目：截止到2026/12/21直播时，包含选拔考试和正式比赛在内的H.I.F.的累计偶像培育挑战次数最接近哪一个？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-01-b",
+      "name": "Q1回答A「3,000万次」",
+      "description": "「自信满满☆年末初星问答！」Q1的答题道具\n题目：截止到2026/12/21直播时，包含选拔考试和正式比赛在内的H.I.F.的累计偶像培育挑战次数最接近哪一个？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-01-c",
+      "name": "Q1回答A「5,000万次」",
+      "description": "「自信满满☆年末初星问答！」Q1的答题道具\n题目：截止到2026/12/21直播时，包含选拔考试和正式比赛在内的H.I.F.的累计偶像培育挑战次数最接近哪一个？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
       "id": "item-friend_coin",
       "name": "好友硬币",
       "description": "可以在好友扭蛋中使用的硬币",
@@ -954,6 +972,12 @@
       "acquisitionRouteDescription": "培育等方式"
     },
     {
+      "id": "item-medal-research-event-011",
+      "name": "研讨狸猫",
+      "description": "可以在活动兑换所中兑换各式报酬的道具",
+      "acquisitionRouteDescription": "培育等方式"
+    },
+    {
       "id": "item-medal-story-character-introduction-001",
       "name": "并肩走过的岁月",
       "description": "可以在活动兑换所中兑换各式报酬的道具",
@@ -1442,6 +1466,12 @@
     {
       "id": "item-piece-idol_hrnm-3-018",
       "name": "[SUGAR FLAVOR]姬崎莉波的碎片",
+      "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
+      "acquisitionRouteDescription": "扭蛋等方式"
+    },
+    {
+      "id": "item-piece-idol_hrnm-3-019",
+      "name": "[标]姬崎莉波的碎片",
       "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
       "acquisitionRouteDescription": "扭蛋等方式"
     },
@@ -2076,6 +2106,12 @@
       "acquisitionRouteDescription": "扭蛋等方式"
     },
     {
+      "id": "item-piece-idol_ttmr-3-019",
+      "name": "[标]月村手毬的碎片",
+      "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
+      "acquisitionRouteDescription": "扭蛋等方式"
+    },
+    {
       "id": "item-piece-idol_ttmr-3-021",
       "name": "[「我要说了哦。」]月村手毬的碎片",
       "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
@@ -2226,6 +2262,12 @@
       "acquisitionRouteDescription": "竞技场"
     },
     {
+      "id": "item-quiz-01-event-001-exchange",
+      "name": "自信满满☆年末初星问答！Q1答题券",
+      "description": "可以在自信满满☆年末初星问答！Q1兑换所中兑换答题道具的道具",
+      "acquisitionRouteDescription": ""
+    },
+    {
       "id": "item-research-event-001",
       "name": "亚纱里老师贴纸",
       "description": "可以在亚纱里老师的培育研讨会活动中，重新抽取回忆能力的道具",
@@ -2281,6 +2323,12 @@
     },
     {
       "id": "item-research-event-010",
+      "name": "亚纱里老师贴纸",
+      "description": "可以在亚纱里老师的培育研讨会活动中，重新抽取回忆能力的道具",
+      "acquisitionRouteDescription": "培育等方式"
+    },
+    {
+      "id": "item-research-event-011",
       "name": "亚纱里老师贴纸",
       "description": "可以在亚纱里老师的培育研讨会活动中，重新抽取回忆能力的道具",
       "acquisitionRouteDescription": "培育等方式"
