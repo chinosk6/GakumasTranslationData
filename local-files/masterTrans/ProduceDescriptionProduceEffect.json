@@ -187,23 +187,23 @@
     },
     {
       "type": "ProduceEffectType_LessonSpChangeRatePermilAddition",
-      "name": "SP训练发生概率增加"
+      "name": "SP训练发生率增加"
     },
     {
       "type": "ProduceEffectType_LessonVocalSpChangeRatePermilAddition",
-      "name": "歌唱SP训练发生概率增加"
+      "name": "歌唱SP训练发生率增加"
     },
     {
       "type": "ProduceEffectType_LessonDanceSpChangeRatePermilAddition",
-      "name": "舞蹈SP训练发生概率增加"
+      "name": "舞蹈SP训练发生率增加"
     },
     {
       "type": "ProduceEffectType_LessonVisualSpChangeRatePermilAddition",
-      "name": "视觉SP训练发生概率增加"
+      "name": "视觉SP训练发生率增加"
     },
     {
       "type": "ProduceEffectType_LessonSpChangeRatePermilDown",
-      "name": "SP训练发生概率减少"
+      "name": "SP训练发生率减少"
     },
     {
       "type": "ProduceEffectType_ExamStatusEnchant",
