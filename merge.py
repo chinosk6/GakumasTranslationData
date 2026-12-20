@@ -91,3 +91,7 @@ if __name__ == "__main__":
     if os.path.exists(master_translation_dest_folder):
         shutil.rmtree(master_translation_dest_folder)
     shutil.copytree(master_translation_source_folder, master_translation_dest_folder)
+    shutil.copyfile(
+        "./gakumas-master-translation/descriptionOrder.json",
+        "./local-files/descriptionOrder.json",
+    )
