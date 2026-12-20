@@ -463,27 +463,27 @@
     {
       "id": "achieve-i_card-atbm-3-020-02",
       "name": "Unbalance",
-      "description": "【Unbalance】有村麻央的特训阶段提升至{threshold}级"
+      "description": "【Unbalance】雨夜燕的特训阶段提升至{threshold}级"
     },
     {
       "id": "achieve-i_card-atbm-3-020-03",
       "name": "只要我们两人在一起",
-      "description": "【Unbalance】有村麻央的培育中获得{threshold}次A+以上的评价"
+      "description": "【Unbalance】雨夜燕的培育中获得{threshold}次A+以上的评价"
     },
     {
       "id": "achieve-i_card-atbm-3-020-04",
       "name": "Unbalance +",
-      "description": "【Unbalance】有村麻央的特训阶段提升至{threshold}级"
+      "description": "【Unbalance】雨夜燕的特训阶段提升至{threshold}级"
     },
     {
       "id": "achieve-i_card-atbm-3-020-05",
       "name": "Unbalance ++",
-      "description": "【Unbalance】有村麻央的特训阶段提升至{threshold}级"
+      "description": "【Unbalance】雨夜燕的特训阶段提升至{threshold}级"
     },
     {
       "id": "achieve-i_card-atbm-3-020-06",
       "name": "Unbalance +++",
-      "description": "【Unbalance】有村麻央的特训阶段提升至{threshold}级"
+      "description": "【Unbalance】雨夜燕的特训阶段提升至{threshold}级"
     },
     {
       "id": "achieve-i_card-fktn-2-000-04",
@@ -497,7 +497,7 @@
     },
     {
       "id": "achieve-i_card-fktn-2-000-06",
-      "name": "可爱♡开始啦 ++",
+      "name": "可爱♡开始啦 +++",
       "description": "【可爱♡开始啦】藤田琴音的特训阶段提升至{threshold}级"
     },
     {
@@ -1084,6 +1084,36 @@
       "id": "achieve-i_card-hmsz-3-020-06",
       "name": "「我要说了哦。」 +++",
       "description": "【「我要说了哦。」】秦谷美铃的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-01",
+      "name": "海底的摇篮",
+      "description": "【海奏摇篮曲】秦谷美铃的培育中通过最终考试"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-02",
+      "name": "海奏摇篮曲",
+      "description": "【海奏摇篮曲】秦谷美铃的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-03",
+      "name": "晚安",
+      "description": "【海奏摇篮曲】秦谷美铃的培育中获得{threshold}次A+以上的评价"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-04",
+      "name": "海奏摇篮曲 +",
+      "description": "【海奏摇篮曲】秦谷美铃的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-05",
+      "name": "海奏摇篮曲 ++",
+      "description": "【海奏摇篮曲】秦谷美铃的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hmsz-3-022-06",
+      "name": "海奏摇篮曲 +++",
+      "description": "【海奏摇篮曲】秦谷美铃的特训阶段提升至{threshold}级"
     },
     {
       "id": "achieve-i_card-hrnm-2-000-04",
@@ -3092,7 +3122,7 @@
     },
     {
       "id": "achieve-i_card-shro-3-000-06",
-      "name": "光景 ++++",
+      "name": "光景 +++",
       "description": "【光景】筱泽广的特训阶段提升至{threshold}级"
     },
     {
@@ -4058,12 +4088,12 @@
     {
       "id": "achieve-o_006",
       "name": "新手毕业",
-      "description": "达到制作人Lv{threshold}"
+      "description": "让制作人等级达到Lv{threshold}"
     },
     {
       "id": "achieve-o_007",
       "name": "半途而废",
-      "description": "达到制作人Lv{threshold}"
+      "description": "让制作人等级达到Lv{threshold}"
     },
     {
       "id": "achieve-o_009",
@@ -4168,7 +4198,7 @@
     {
       "id": "achieve-p_common-001",
       "name": "幕后的功臣",
-      "description": "累计获得{threshold}点P点数"
+      "description": "累计获得{threshold}P点数"
     },
     {
       "id": "achieve-p_common-002",
@@ -4223,7 +4253,7 @@
     {
       "id": "achieve-p_common-012",
       "name": "有备无患",
-      "description": "在培育中选择活动补给・慰问品{threshold}次"
+      "description": "在培育中选择{threshold}次活动补给・慰问品"
     },
     {
       "id": "achieve-p_common-013",
@@ -4233,7 +4263,7 @@
     {
       "id": "achieve-p_common-014",
       "name": "指导高手",
-      "description": "在培育中强化技能卡{threshold}次"
+      "description": "在培育中强化{threshold}次技能卡"
     },
     {
       "id": "achieve-p_common-015",
@@ -4253,7 +4283,7 @@
     {
       "id": "achieve-p_common-018",
       "name": "热血指导",
-      "description": "在培育中累计消耗{threshold}点体力"
+      "description": "在培育中累计消耗{threshold}体力"
     },
     {
       "id": "achieve-p_common-019",
@@ -4313,12 +4343,12 @@
     {
       "id": "achieve-p_common-030",
       "name": "陪伴梦想之人",
-      "description": "以S4以上得分通过{threshold}次最终考试吧"
+      "description": "以S4以上得分通过{threshold}次最终考试"
     },
     {
       "id": "achieve-p_common-031",
       "name": "引向光明之人",
-      "description": "以S4+以上得分通过{threshold}次最终考试吧"
+      "description": "以S4+以上得分通过{threshold}次最终考试"
     },
     {
       "id": "achieve-p_common-032",
@@ -4358,17 +4388,17 @@
     {
       "id": "achieve-p_idol-amao-004",
       "name": "真正的魅力",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次B以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-005",
       "name": "想要展现的样子",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次A以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-006",
       "name": "我的风格",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次S以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-007",
@@ -4388,7 +4418,7 @@
     {
       "id": "achieve-p_idol-amao-010",
       "name": "小王子",
-      "description": "有村麻央获得{threshold}粉丝"
+      "description": "有村麻央获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-amao-011",
@@ -4398,12 +4428,12 @@
     {
       "id": "achieve-p_idol-amao-012",
       "name": "清爽饮料",
-      "description": "在有村麻央的培育中使用P饮料{threshold}次"
+      "description": "在有村麻央的培育中使用{threshold}次P饮料"
     },
     {
       "id": "achieve-p_idol-amao-013",
       "name": "护身术达人",
-      "description": "在有村麻央的培育中累计消耗体力{threshold}"
+      "description": "在有村麻央的培育中累计消耗{threshold}体力"
     },
     {
       "id": "achieve-p_idol-amao-014",
@@ -4418,7 +4448,7 @@
     {
       "id": "achieve-p_idol-amao-016",
       "name": "我一定会做到的！",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-017",
@@ -4438,12 +4468,12 @@
     {
       "id": "achieve-p_idol-amao-020",
       "name": "接受吧，我的风格",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-021",
       "name": "请让我喜欢上",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-022",
@@ -4453,17 +4483,17 @@
     {
       "id": "achieve-p_idol-amao-023",
       "name": "可爱又帅气的王子",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-024",
       "name": "为同梦而翔",
-      "description": "使用有村麻央通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让有村麻央通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-025",
       "name": "『0号』的舞台站位",
-      "description": "使用有村麻央在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让有村麻央在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-026",
@@ -4473,7 +4503,7 @@
     {
       "id": "achieve-p_idol-amao-027",
       "name": "符合我的选择",
-      "description": "让有村麻央通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让有村麻央通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-amao-030",
@@ -4521,6 +4551,46 @@
       "description": "有村麻央挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-amao-refine-001",
+      "name": "成为让自己骄傲的人",
+      "description": "有村麻央在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-002",
+      "name": "用得其所",
+      "description": "有村麻央在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-003",
+      "name": "越打磨越闪亮",
+      "description": "有村麻央在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-004",
+      "name": "光芒不减分毫",
+      "description": "有村麻央在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-005",
+      "name": "干劲补给",
+      "description": "有村麻央在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-006",
+      "name": "精心挑选的收藏",
+      "description": "有村麻央在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-007",
+      "name": "麻央专属定制",
+      "description": "有村麻央在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-amao-refine-008",
+      "name": "任务顺利完成了呢",
+      "description": "有村麻央在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-atbm-000",
       "name": "价值的证明",
       "description": "观看雨夜燕的True End"
@@ -4553,17 +4623,17 @@
     {
       "id": "achieve-p_idol-atbm-004",
       "name": "过高的自尊",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次B以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-005",
       "name": "超越之路",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次A以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-006",
       "name": "准备攀登顶峰",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次S以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-007",
@@ -4583,7 +4653,7 @@
     {
       "id": "achieve-p_idol-atbm-010",
       "name": "反派系偶像",
-      "description": "雨夜燕获得{threshold}粉丝"
+      "description": "雨夜燕获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-atbm-011",
@@ -4593,7 +4663,7 @@
     {
       "id": "achieve-p_idol-atbm-012",
       "name": "滋养强壮",
-      "description": "在雨夜燕的培育中使用P饮料{threshold}次"
+      "description": "在雨夜燕的培育中使用{threshold}次P饮料"
     },
     {
       "id": "achieve-p_idol-atbm-013",
@@ -4613,7 +4683,7 @@
     {
       "id": "achieve-p_idol-atbm-016",
       "name": "至高的喜悦",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-017",
@@ -4633,27 +4703,27 @@
     {
       "id": "achieve-p_idol-atbm-020",
       "name": "应当前进的道路",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-021",
       "name": "去把它拿下吧！",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-023",
       "name": "启明星的对手",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-024",
       "name": "点燃心中的火焰",
-      "description": "使用雨夜燕通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-025",
       "name": "一直渴望的称号",
-      "description": "使用雨夜燕在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让雨夜燕在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-026",
@@ -4663,7 +4733,7 @@
     {
       "id": "achieve-p_idol-atbm-027",
       "name": "最早的粉丝",
-      "description": "让雨夜燕通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让雨夜燕通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-atbm-030",
@@ -4709,6 +4779,46 @@
       "id": "achieve-p_idol-atbm-039",
       "name": "百炼成钢",
       "description": "雨夜燕挑战{threshold}次竞技场"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-001",
+      "name": "实力的证明",
+      "description": "雨夜燕在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-002",
+      "name": "精打细算",
+      "description": "雨夜燕在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-003",
+      "name": "千锤百炼的实力",
+      "description": "雨夜燕在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-004",
+      "name": "锋芒渐露",
+      "description": "雨夜燕在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-005",
+      "name": "斗志补给",
+      "description": "雨夜燕在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-006",
+      "name": "严选收藏",
+      "description": "雨夜燕在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-007",
+      "name": "燕专属定制",
+      "description": "雨夜燕在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-atbm-refine-008",
+      "name": "任务完成了",
+      "description": "雨夜燕在TOPS中达成{threshold}个训练・考试中出现的任务"
     },
     {
       "id": "achieve-p_idol-card-amao-002-1",
@@ -5013,17 +5123,17 @@
     {
       "id": "achieve-p_idol-fktn-004",
       "name": "工作就是工作",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次B以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-005",
       "name": "不能在这里跌倒",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次A以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-006",
       "name": "逆袭从这里开始",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次S以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-007",
@@ -5043,7 +5153,7 @@
     {
       "id": "achieve-p_idol-fktn-010",
       "name": "初星学园的看板娘",
-      "description": "藤田琴音获得{threshold}粉丝"
+      "description": "藤田琴音获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-fktn-011",
@@ -5053,7 +5163,7 @@
     {
       "id": "achieve-p_idol-fktn-012",
       "name": "偶像适应性S",
-      "description": "在藤田琴音的培育中累计获得评价{threshold}"
+      "description": "在藤田琴音的培育中累计获得{threshold}的培育评价"
     },
     {
       "id": "achieve-p_idol-fktn-013",
@@ -5073,7 +5183,7 @@
     {
       "id": "achieve-p_idol-fktn-016",
       "name": "一起大赚一笔吧～♡",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-017",
@@ -5093,12 +5203,12 @@
     {
       "id": "achieve-p_idol-fktn-020",
       "name": "向往着的，星星的光芒",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-021",
       "name": "我一定会超越星光的！",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-022",
@@ -5108,17 +5218,17 @@
     {
       "id": "achieve-p_idol-fktn-023",
       "name": "黄金世代的带头者",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-024",
       "name": "把能做的事全都做上！",
-      "description": "使用藤田琴音通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-025",
       "name": "梦中所见的光景",
-      "description": "使用藤田琴音在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让藤田琴音在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-026",
@@ -5128,7 +5238,7 @@
     {
       "id": "achieve-p_idol-fktn-027",
       "name": "借款，全额还清！",
-      "description": "让藤田琴音通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让藤田琴音通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-fktn-030",
@@ -5176,6 +5286,46 @@
       "description": "藤田琴音挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-fktn-refine-001",
+      "name": "不负期待♪",
+      "description": "藤田琴音在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-002",
+      "name": "要花得划算！",
+      "description": "藤田琴音在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-003",
+      "name": "可爱再升级",
+      "description": "藤田琴音在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-004",
+      "name": "最佳纪录刷新中♡",
+      "description": "藤田琴音在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-005",
+      "name": "活力补给♪",
+      "description": "藤田琴音在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-006",
+      "name": "可爱收藏",
+      "description": "藤田琴音在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-007",
+      "name": "琴音专属定制",
+      "description": "藤田琴音在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-fktn-refine-008",
+      "name": "任务完成啦～♡",
+      "description": "藤田琴音在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-hkne-000",
       "name": "两个梦想",
       "description": "观看冰渡香名江的True End"
@@ -5198,17 +5348,17 @@
     {
       "id": "achieve-p_idol-hkne-004",
       "name": "一切为了大小姐",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次B以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-005",
       "name": "被光照亮的我",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次A以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-006",
       "name": "新旅程的起点",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次S以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-007",
@@ -5228,7 +5378,7 @@
     {
       "id": "achieve-p_idol-hkne-010",
       "name": "怀揣梦想与心意",
-      "description": "冰渡香名江获得{threshold}粉丝"
+      "description": "冰渡香名江获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-hkne-011",
@@ -5238,12 +5388,12 @@
     {
       "id": "achieve-p_idol-hkne-012",
       "name": "偶像的资质",
-      "description": "在冰渡香名江的培育中累计获得评价{threshold}"
+      "description": "在冰渡香名江的培育中累计获得{threshold}的培育评价"
     },
     {
       "id": "achieve-p_idol-hkne-013",
       "name": "侍从的心得",
-      "description": "在冰渡香名江的培育中强化技能卡{threshold}次"
+      "description": "在冰渡香名江的培育中强化{threshold}次技能卡"
     },
     {
       "id": "achieve-p_idol-hkne-014",
@@ -5258,7 +5408,7 @@
     {
       "id": "achieve-p_idol-hkne-016",
       "name": "我想闪耀舞台，也想侍奉左右",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-017",
@@ -5273,27 +5423,27 @@
     {
       "id": "achieve-p_idol-hkne-020",
       "name": "舞台上的款待",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-021",
       "name": "我会在光芒下绽放",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-023",
       "name": "传闻中的才女",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-024",
       "name": "作为偶像的我",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-027",
       "name": "主角的心得",
-      "description": "使用冰渡香名江通过最终考试并获得{threshold}次S4以上评价"
+      "description": "让冰渡香名江通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-hkne-030",
@@ -5341,6 +5491,46 @@
       "description": "冰渡香名江挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-hkne-refine-001",
+      "name": "学习的成果",
+      "description": "冰渡香名江在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-002",
+      "name": "必要开支",
+      "description": "冰渡香名江在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-003",
+      "name": "眼界渐宽",
+      "description": "冰渡香名江在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-004",
+      "name": "遇见未知的自己",
+      "description": "冰渡香名江在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-005",
+      "name": "治愈补给",
+      "description": "冰渡香名江在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-006",
+      "name": "压箱底的珍藏",
+      "description": "冰渡香名江在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-007",
+      "name": "香名江专属定制",
+      "description": "冰渡香名江在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hkne-refine-008",
+      "name": "任务已完成",
+      "description": "冰渡香名江在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-hmsz-000",
       "name": "人生最美好的一天",
       "description": "观看秦谷美铃的True End"
@@ -5373,22 +5563,22 @@
     {
       "id": "achieve-p_idol-hmsz-004",
       "name": "放松肩膀",
-      "description": "使用秦谷美铃通过最终考试并获得{threshold}次B以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-005",
       "name": "我的本心",
-      "description": "使用秦谷美铃通过最终考试并获得{threshold}次A以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-006",
       "name": "永远携手并肩",
-      "description": "使用秦谷美铃通过最终考试并获得{threshold}次S以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-007",
       "name": "再表演一次",
-      "description": "完成秦谷美铃的培育{threshold}次"
+      "description": "完成{threshold}次秦谷美铃的培育"
     },
     {
       "id": "achieve-p_idol-hmsz-008",
@@ -5403,7 +5593,7 @@
     {
       "id": "achieve-p_idol-hmsz-010",
       "name": "大家一起睡午觉",
-      "description": "秦谷美铃获得{threshold}粉丝"
+      "description": "秦谷美铃获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-hmsz-011",
@@ -5413,12 +5603,12 @@
     {
       "id": "achieve-p_idol-hmsz-012",
       "name": "一直都我行我素",
-      "description": "在秦谷美铃的培育中累计获得评价{threshold}"
+      "description": "在秦谷美铃的培育中累计获得{threshold}的培育评价"
     },
     {
       "id": "achieve-p_idol-hmsz-013",
       "name": "爱操心",
-      "description": "在秦谷美铃的培育中强化技能卡{threshold}次"
+      "description": "在秦谷美铃的培育中强化{threshold}次技能卡"
     },
     {
       "id": "achieve-p_idol-hmsz-014",
@@ -5433,7 +5623,7 @@
     {
       "id": "achieve-p_idol-hmsz-016",
       "name": "我在此等候",
-      "description": "在秦谷美铃的培育中通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-017",
@@ -5453,27 +5643,27 @@
     {
       "id": "achieve-p_idol-hmsz-020",
       "name": "离梦想之地，只差一点",
-      "description": "在秦谷美铃的培育中通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-021",
       "name": "我一定会把它，夺回来的",
-      "description": "使用秦谷美铃通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-023",
       "name": "致命魅力的偶像",
-      "description": "使用秦谷美铃通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-024",
       "name": "为了履行约定",
-      "description": "使用秦谷美铃通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-025",
       "name": "我们的梦想的开始",
-      "description": "使用秦谷美铃在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让秦谷美铃在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-026",
@@ -5483,7 +5673,7 @@
     {
       "id": "achieve-p_idol-hmsz-027",
       "name": "更进一步的关系",
-      "description": "让秦谷美铃通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让秦谷美铃通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-hmsz-030",
@@ -5531,6 +5721,46 @@
       "description": "秦谷美铃挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-hmsz-refine-001",
+      "name": "一切都只是途中的一站",
+      "description": "秦谷美铃在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-002",
+      "name": "物尽其用",
+      "description": "秦谷美铃在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-003",
+      "name": "通往高处的路",
+      "description": "秦谷美铃在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-004",
+      "name": "游刃有余",
+      "description": "秦谷美铃在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-005",
+      "name": "歇口气，充充电",
+      "description": "秦谷美铃在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-006",
+      "name": "随心收藏",
+      "description": "秦谷美铃在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-007",
+      "name": "美铃专属定制",
+      "description": "秦谷美铃在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hmsz-refine-008",
+      "name": "任务完成了哦",
+      "description": "秦谷美铃在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-hrnm-000",
       "name": "真实的心意",
       "description": "观看姬崎莉波的True End"
@@ -5563,17 +5793,17 @@
     {
       "id": "achieve-p_idol-hrnm-004",
       "name": "仿佛回到了那个时候",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次B以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-005",
       "name": "你所喜欢的我",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次A以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-006",
       "name": "姐姐模式",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次S以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-007",
@@ -5593,7 +5823,7 @@
     {
       "id": "achieve-p_idol-hrnm-010",
       "name": "姐姐的包容力",
-      "description": "姬崎莉波获得{threshold}粉丝"
+      "description": "姬崎莉波获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-hrnm-011",
@@ -5603,12 +5833,12 @@
     {
       "id": "achieve-p_idol-hrnm-012",
       "name": "滋润心灵",
-      "description": "在姬崎莉波的培育中使用P饮料{threshold}次"
+      "description": "在姬崎莉波的培育中使用{threshold}次P饮料"
     },
     {
       "id": "achieve-p_idol-hrnm-013",
       "name": "认真踏实地",
-      "description": "在姬崎莉波的培育中累计消耗体力{threshold}点"
+      "description": "在姬崎莉波的培育中累计消耗{threshold}体力"
     },
     {
       "id": "achieve-p_idol-hrnm-014",
@@ -5623,7 +5853,7 @@
     {
       "id": "achieve-p_idol-hrnm-016",
       "name": "重要的、说不出口的愿望",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-017",
@@ -5643,12 +5873,12 @@
     {
       "id": "achieve-p_idol-hrnm-020",
       "name": "承载梦想，传递梦想",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-021",
       "name": "就在你身旁，证明给你看",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-022",
@@ -5658,17 +5888,17 @@
     {
       "id": "achieve-p_idol-hrnm-023",
       "name": "大家的温柔大姐姐",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-024",
       "name": "回望初心",
-      "description": "使用姬崎莉波通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-025",
       "name": "能看见启明星的景色",
-      "description": "使用姬崎莉波在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让姬崎莉波在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-026",
@@ -5678,7 +5908,7 @@
     {
       "id": "achieve-p_idol-hrnm-027",
       "name": "我真实的心意",
-      "description": "让姬崎莉波通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让姬崎莉波通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-hrnm-030",
@@ -5726,6 +5956,46 @@
       "description": "姬崎莉波挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-hrnm-refine-001",
+      "name": "两人一起跨过的难关",
+      "description": "姬崎莉波在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-002",
+      "name": "花钱要有计划",
+      "description": "姬崎莉波在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-003",
+      "name": "一点点积攒的自信",
+      "description": "姬崎莉波在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-004",
+      "name": "努力终有回报",
+      "description": "姬崎莉波在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-005",
+      "name": "犒劳一下自己♪",
+      "description": "姬崎莉波在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-006",
+      "name": "心爱的收藏",
+      "description": "姬崎莉波在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-007",
+      "name": "莉波专属定制",
+      "description": "姬崎莉波在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hrnm-refine-008",
+      "name": "任务完成了呢♪",
+      "description": "姬崎莉波在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-hski-000",
       "name": "无敌的顶级偶像",
       "description": "观看花海咲季的True End"
@@ -5758,17 +6028,17 @@
     {
       "id": "achieve-p_idol-hski-004",
       "name": "不屈的偶像",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次B以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-005",
       "name": "最棒的姐姐",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次A以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-006",
       "name": "一生一次的挣扎",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次S以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-007",
@@ -5788,7 +6058,7 @@
     {
       "id": "achieve-p_idol-hski-010",
       "name": "小小姐姐",
-      "description": "花海咲季获得{threshold}粉丝"
+      "description": "花海咲季获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-hski-011",
@@ -5798,12 +6068,12 @@
     {
       "id": "achieve-p_idol-hski-012",
       "name": "直到巅峰都不会停下",
-      "description": "在花海咲季的培育中累计获得{threshold}的评价"
+      "description": "在花海咲季的培育中累计获得{threshold}的培育评价"
     },
     {
       "id": "achieve-p_idol-hski-013",
       "name": "无限的进取心",
-      "description": "在花海咲季的培育中强化技能卡{threshold}次"
+      "description": "在花海咲季的培育中强化{threshold}次技能卡"
     },
     {
       "id": "achieve-p_idol-hski-014",
@@ -5818,7 +6088,7 @@
     {
       "id": "achieve-p_idol-hski-016",
       "name": "我一次都不会输",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-017",
@@ -5838,12 +6108,12 @@
     {
       "id": "achieve-p_idol-hski-020",
       "name": "名为的偶像的武器",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-021",
       "name": "绝对不会让你逃掉的！",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-022",
@@ -5853,17 +6123,17 @@
     {
       "id": "achieve-p_idol-hski-023",
       "name": "不服输的优等生",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-024",
       "name": "我要证明我是正确的",
-      "description": "使用花海咲季通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让花海咲季通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-025",
       "name": "最强的证明",
-      "description": "使用花海咲季在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让花海咲季在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-026",
@@ -5873,7 +6143,7 @@
     {
       "id": "achieve-p_idol-hski-027",
       "name": "崭新的花海咲季",
-      "description": "让花海咲季通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让花海咲季通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-hski-030",
@@ -5921,6 +6191,46 @@
       "description": "花海咲季挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-hski-refine-001",
+      "name": "我们才是第一！",
+      "description": "花海咲季在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-002",
+      "name": "毫无保留！",
+      "description": "花海咲季在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-003",
+      "name": "为胜利布局",
+      "description": "花海咲季在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-004",
+      "name": "超越巅峰的一招",
+      "description": "花海咲季在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-005",
+      "name": "营养补给！",
+      "description": "花海咲季在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-006",
+      "name": "完美收藏",
+      "description": "花海咲季在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-007",
+      "name": "咲季专属定制",
+      "description": "花海咲季在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hski-refine-008",
+      "name": "任务完成啦！",
+      "description": "花海咲季在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-hume-000",
       "name": "人生最精彩的发挥",
       "description": "观看花海佑芽的True End"
@@ -5953,17 +6263,17 @@
     {
       "id": "achieve-p_idol-hume-004",
       "name": "至少在气势上不会输",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次B以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-005",
       "name": "下次绝对要成功！",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次A以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-006",
       "name": "比今天更强的我",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次S以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-007",
@@ -5983,7 +6293,7 @@
     {
       "id": "achieve-p_idol-hume-010",
       "name": "王道偶像",
-      "description": "花海佑芽获得{threshold}粉丝"
+      "description": "花海佑芽获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-hume-011",
@@ -5993,7 +6303,7 @@
     {
       "id": "achieve-p_idol-hume-012",
       "name": "想要很多！",
-      "description": "在花海佑芽的培育中使用P饮料{threshold}次"
+      "description": "在花海佑芽的培育中使用{threshold}次P饮料"
     },
     {
       "id": "achieve-p_idol-hume-013",
@@ -6013,7 +6323,7 @@
     {
       "id": "achieve-p_idol-hume-016",
       "name": "目标是常胜不败！",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-017",
@@ -6033,27 +6343,27 @@
     {
       "id": "achieve-p_idol-hume-020",
       "name": "更进一步的突破",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-021",
       "name": "我想认真成为偶像",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-023",
       "name": "初星学园的怪物",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-024",
       "name": "成为姐姐的目标",
-      "description": "使用花海佑芽通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-025",
       "name": "故事的开端",
-      "description": "使用花海佑芽在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让花海佑芽在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-026",
@@ -6063,7 +6373,7 @@
     {
       "id": "achieve-p_idol-hume-027",
       "name": "不是照猫画虎，而是真本领",
-      "description": "让花海佑芽通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让花海佑芽通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-hume-030",
@@ -6111,6 +6421,46 @@
       "description": "花海佑芽挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-hume-refine-001",
+      "name": "越难越好！",
+      "description": "花海佑芽在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-002",
+      "name": "为未来提前投资",
+      "description": "花海佑芽在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-003",
+      "name": "成长无上限",
+      "description": "花海佑芽在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-004",
+      "name": "过人的胜负直觉",
+      "description": "花海佑芽在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-005",
+      "name": "能量补给！",
+      "description": "花海佑芽在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-006",
+      "name": "令人兴奋的收藏",
+      "description": "花海佑芽在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-007",
+      "name": "佑芽专属定制",
+      "description": "花海佑芽在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-hume-refine-008",
+      "name": "任务完成了！",
+      "description": "花海佑芽在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-jsna-000",
       "name": "真正的顶级偶像",
       "description": "观看十王星南的True End"
@@ -6143,17 +6493,17 @@
     {
       "id": "achieve-p_idol-jsna-004",
       "name": "若有希望",
-      "description": "使用十王星南通过最终考试并获得{threshold}次B以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-005",
       "name": "将弱点化为武器",
-      "description": "使用十王星南通过最终考试并获得{threshold}次A以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-006",
       "name": "梦想在此",
-      "description": "使用十王星南通过最终考试并获得{threshold}次S以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-007",
@@ -6173,7 +6523,7 @@
     {
       "id": "achieve-p_idol-jsna-010",
       "name": "如童年般",
-      "description": "十王星南获得{threshold}粉丝"
+      "description": "十王星南获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-jsna-011",
@@ -6188,7 +6538,7 @@
     {
       "id": "achieve-p_idol-jsna-013",
       "name": "以一切为养分",
-      "description": "在十王星南的培育中累计消耗{threshold}点体力"
+      "description": "在十王星南的培育中累计消耗{threshold}体力"
     },
     {
       "id": "achieve-p_idol-jsna-014",
@@ -6203,7 +6553,7 @@
     {
       "id": "achieve-p_idol-jsna-016",
       "name": "共同迈向巅峰",
-      "description": "使用十王星南通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-017",
@@ -6223,12 +6573,12 @@
     {
       "id": "achieve-p_idol-jsna-020",
       "name": "手中的光辉",
-      "description": "使用十王星南通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-021",
       "name": "与你共同前进",
-      "description": "使用十王星南通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-022",
@@ -6238,17 +6588,17 @@
     {
       "id": "achieve-p_idol-jsna-023",
       "name": "启明星般的顶级偶像",
-      "description": "使用十王星南通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-024",
       "name": "属于我们的两个梦想",
-      "description": "使用十王星南通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让十王星南通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-025",
       "name": "十王星南的遗产",
-      "description": "使用十王星南在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让十王星南在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-026",
@@ -6258,7 +6608,7 @@
     {
       "id": "achieve-p_idol-jsna-027",
       "name": "成功实现的野心",
-      "description": "让十王星南通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让十王星南通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-jsna-030",
@@ -6306,6 +6656,46 @@
       "description": "十王星南挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-jsna-refine-001",
+      "name": "永无止境的挑战",
+      "description": "十王星南在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-002",
+      "name": "是时候一展指挥才能了",
+      "description": "十王星南在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-003",
+      "name": "我还有的是办法",
+      "description": "十王星南在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-004",
+      "name": "身经百战的气度",
+      "description": "十王星南在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-005",
+      "name": "偶像力补给！",
+      "description": "十王星南在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-006",
+      "name": "引以为傲的收藏",
+      "description": "十王星南在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-007",
+      "name": "星南专属定制",
+      "description": "十王星南在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-jsna-refine-008",
+      "name": "任务完成了呢",
+      "description": "十王星南在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-kcna-000",
       "name": "等级1的新人偶像",
       "description": "观看仓本千奈的True End"
@@ -6338,17 +6728,17 @@
     {
       "id": "achieve-p_idol-kcna-004",
       "name": "绝对是倒数第一！",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次B以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-005",
       "name": "对爷爷的反抗",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次A以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-006",
       "name": "成为优秀的偶像！",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次S以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-007",
@@ -6368,7 +6758,7 @@
     {
       "id": "achieve-p_idol-kcna-010",
       "name": "备受喜爱的偶像",
-      "description": "仓本千奈获得{threshold}粉丝"
+      "description": "仓本千奈获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-kcna-011",
@@ -6398,7 +6788,7 @@
     {
       "id": "achieve-p_idol-kcna-016",
       "name": "向着梦想的舞台迈进吧",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-017",
@@ -6418,27 +6808,27 @@
     {
       "id": "achieve-p_idol-kcna-020",
       "name": "不可分割的力量",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-021",
       "name": "我一定会华丽地战斗下去！",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-023",
       "name": "出色的一流偶像",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-024",
       "name": "我自荐参选哇！",
-      "description": "使用仓本千奈通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-025",
       "name": "愈发膨胀的梦想 ",
-      "description": "使用仓本千奈在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让仓本千奈在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-026",
@@ -6448,7 +6838,7 @@
     {
       "id": "achieve-p_idol-kcna-027",
       "name": "下任学生会长，内定！",
-      "description": "让仓本千奈通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让仓本千奈通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-kcna-030",
@@ -6496,6 +6886,46 @@
       "description": "仓本千奈挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-kcna-refine-001",
+      "name": "了不起的成果",
+      "description": "仓本千奈在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-002",
+      "name": "出手阔绰",
+      "description": "仓本千奈在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-003",
+      "name": "每天都在进步！",
+      "description": "仓本千奈在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-004",
+      "name": "踏实的脚步",
+      "description": "仓本千奈在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-005",
+      "name": "笑容补给♪",
+      "description": "仓本千奈在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-006",
+      "name": "心动收藏",
+      "description": "仓本千奈在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-007",
+      "name": "千奈专属定制",
+      "description": "仓本千奈在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-kcna-refine-008",
+      "name": "任务完成了哇！",
+      "description": "仓本千奈在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-kllj-000",
       "name": "光",
       "description": "观看葛城莉莉娅的True End"
@@ -6503,7 +6933,7 @@
     {
       "id": "achieve-p_idol-kllj-000-1",
       "name": "我要成为顶级偶像！",
-      "description": "观看葛城莉莉娅的True End ：N.I.A"
+      "description": "观看葛城莉莉娅的True End : N.I.A"
     },
     {
       "id": "achieve-p_idol-kllj-000-2",
@@ -6528,17 +6958,17 @@
     {
       "id": "achieve-p_idol-kllj-004",
       "name": "想在大家面前唱歌",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次B以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-005",
       "name": "成为偶像",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次A以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-006",
       "name": "展翅高飞的莉莉娅",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次S以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-007",
@@ -6558,7 +6988,7 @@
     {
       "id": "achieve-p_idol-kllj-010",
       "name": "坚定的目光",
-      "description": "葛城莉莉娅获得{threshold}粉丝"
+      "description": "葛城莉莉娅获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-kllj-011",
@@ -6568,12 +6998,12 @@
     {
       "id": "achieve-p_idol-kllj-012",
       "name": "大声喊出来",
-      "description": "在葛城莉莉娅的培育中，累计获得{threshold}点元气"
+      "description": "在葛城莉莉娅的培育中累计获得{threshold}点元气"
     },
     {
       "id": "achieve-p_idol-kllj-013",
       "name": "迈出勇气",
-      "description": "在葛城莉莉娅的培育中，强化技能卡{threshold}次"
+      "description": "在葛城莉莉娅的培育中强化{threshold}次技能卡"
     },
     {
       "id": "achieve-p_idol-kllj-014",
@@ -6588,7 +7018,7 @@
     {
       "id": "achieve-p_idol-kllj-016",
       "name": "再高一点！",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-017",
@@ -6608,27 +7038,27 @@
     {
       "id": "achieve-p_idol-kllj-020",
       "name": "弱小即是强大",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-021",
       "name": "笑到最后，直到那天",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-023",
       "name": "让人想要应援的偶像",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-024",
       "name": "激动人心的情境",
-      "description": "使用葛城莉莉娅通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-025",
       "name": "那天憧憬的偶像",
-      "description": "使用葛城莉莉娅在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让葛城莉莉娅在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-026",
@@ -6638,7 +7068,7 @@
     {
       "id": "achieve-p_idol-kllj-027",
       "name": "结界系偶像的诞生",
-      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让葛城莉莉娅通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-kllj-030",
@@ -6686,6 +7116,46 @@
       "description": "葛城莉莉娅挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-kllj-refine-001",
+      "name": "稳步向前",
+      "description": "葛城莉莉娅在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-002",
+      "name": "现在正是用它的时候",
+      "description": "葛城莉莉娅在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-003",
+      "name": "掌握这份力量",
+      "description": "葛城莉莉娅在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-004",
+      "name": "一步一步，稳扎稳打",
+      "description": "葛城莉莉娅在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-005",
+      "name": "勇气补给",
+      "description": "葛城莉莉娅在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-006",
+      "name": "一点一滴的收藏",
+      "description": "葛城莉莉娅在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-007",
+      "name": "莉莉娅专属定制",
+      "description": "葛城莉莉娅在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-kllj-refine-008",
+      "name": "任务完成了……！",
+      "description": "葛城莉莉娅在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-shro-000",
       "name": "一直，都很开心呢",
       "description": "观看筱泽广的True End"
@@ -6718,17 +7188,17 @@
     {
       "id": "achieve-p_idol-shro-004",
       "name": "最不适合的工作",
-      "description": "使用筱泽广通过最终考试并获得{threshold}次B以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-005",
       "name": "或许会感到不甘心",
-      "description": "使用筱泽广通过最终考试并获得{threshold}次A以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-006",
       "name": "正式契约",
-      "description": "使用筱泽广通过最终考试并获得{threshold}次S以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-007",
@@ -6748,7 +7218,7 @@
     {
       "id": "achieve-p_idol-shro-010",
       "name": "不能放任不管",
-      "description": "筱泽广获得{threshold}粉丝"
+      "description": "筱泽广获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-shro-011",
@@ -6758,7 +7228,7 @@
     {
       "id": "achieve-p_idol-shro-012",
       "name": "即使没有才能也能做到的事",
-      "description": "在筱泽广的培育中累计获得{threshold}的评价"
+      "description": "在筱泽广的培育中累计获得{threshold}的培育评价"
     },
     {
       "id": "achieve-p_idol-shro-013",
@@ -6778,7 +7248,7 @@
     {
       "id": "achieve-p_idol-shro-016",
       "name": "不如意的日子，永无尽头",
-      "description": "在筱泽广的培育中通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-017",
@@ -6798,12 +7268,12 @@
     {
       "id": "achieve-p_idol-shro-020",
       "name": "死亡之路，踏破",
-      "description": "在筱泽广的培育中通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-021",
       "name": "保持兴趣，追逐梦想",
-      "description": "使用筱泽广通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-022",
@@ -6813,17 +7283,17 @@
     {
       "id": "achieve-p_idol-shro-023",
       "name": "气氛顶级偶像",
-      "description": "使用筱泽广通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-024",
       "name": "无数次的奇迹",
-      "description": "使用筱泽广通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让筱泽广通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-025",
       "name": "仅此一夜的奇迹",
-      "description": "使用筱泽广在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让筱泽广在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-026",
@@ -6833,7 +7303,7 @@
     {
       "id": "achieve-p_idol-shro-027",
       "name": "作为偶像的神格",
-      "description": "让筱泽广通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让筱泽广通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-shro-030",
@@ -6881,6 +7351,46 @@
       "description": "筱泽广挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-shro-refine-001",
+      "name": "吃苦也正合我意",
+      "description": "筱泽广在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-002",
+      "name": "赌一赌那份可能性",
+      "description": "筱泽广在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-003",
+      "name": "成长空间十足",
+      "description": "筱泽广在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-004",
+      "name": "好辛苦、好开心",
+      "description": "筱泽广在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-005",
+      "name": "能量、补充",
+      "description": "筱泽广在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-006",
+      "name": "最喜欢的收藏",
+      "description": "筱泽广在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-007",
+      "name": "广专属定制",
+      "description": "筱泽广在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-shro-refine-008",
+      "name": "任务、完成了",
+      "description": "筱泽广在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-ssmk-000",
       "name": "迈出的一步",
       "description": "观看紫云清夏的True End"
@@ -6913,17 +7423,17 @@
     {
       "id": "achieve-p_idol-ssmk-004",
       "name": "既然你这么说，那我就做给你看！",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次B以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-005",
       "name": "直到那个谎言成真",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次A以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-006",
       "name": "界限与羁绊",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次S以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-007",
@@ -6943,7 +7453,7 @@
     {
       "id": "achieve-p_idol-ssmk-010",
       "name": "朋友",
-      "description": "紫云清夏获得{threshold}粉丝"
+      "description": "紫云清夏获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-ssmk-011",
@@ -6953,12 +7463,12 @@
     {
       "id": "achieve-p_idol-ssmk-012",
       "name": "潮流完美掌握",
-      "description": "在紫云清夏的培育中使用P饮料{threshold}次"
+      "description": "在紫云清夏的培育中使用{threshold}次P饮料"
     },
     {
       "id": "achieve-p_idol-ssmk-013",
       "name": "状态不错呢♪",
-      "description": "在紫云清夏的培育中累计消耗体力{threshold}点"
+      "description": "在紫云清夏的培育中累计消耗{threshold}体力"
     },
     {
       "id": "achieve-p_idol-ssmk-014",
@@ -6973,7 +7483,7 @@
     {
       "id": "achieve-p_idol-ssmk-016",
       "name": "一起变强吧！",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-017",
@@ -6993,27 +7503,27 @@
     {
       "id": "achieve-p_idol-ssmk-020",
       "name": "什么都不再隐藏",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-021",
       "name": "轻盈展翅，自在翱翔",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-023",
       "name": "天赋异禀的人",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-024",
       "name": "成为想成为的自己",
-      "description": "使用紫云清夏通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-025",
       "name": "想成为的自己",
-      "description": "使用紫云清夏在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让紫云清夏在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-026",
@@ -7023,7 +7533,7 @@
     {
       "id": "achieve-p_idol-ssmk-027",
       "name": "最初的任性",
-      "description": "让紫云清夏通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让紫云清夏通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-ssmk-030",
@@ -7071,6 +7581,46 @@
       "description": "紫云清夏挑战{threshold}次竞技场"
     },
     {
+      "id": "achieve-p_idol-ssmk-refine-001",
+      "name": "做个能挺起胸膛的自己",
+      "description": "紫云清夏在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-002",
+      "name": "精打细算小能手♪",
+      "description": "紫云清夏在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-003",
+      "name": "磨练出的实力",
+      "description": "紫云清夏在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-004",
+      "name": "展翅的轨迹",
+      "description": "紫云清夏在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-005",
+      "name": "动力补给♪",
+      "description": "紫云清夏在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-006",
+      "name": "闪闪发光的收藏",
+      "description": "紫云清夏在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-007",
+      "name": "清夏专属定制",
+      "description": "紫云清夏在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-ssmk-refine-008",
+      "name": "任务完成～♪",
+      "description": "紫云清夏在TOPS中达成{threshold}个训练・考试中出现的任务"
+    },
+    {
       "id": "achieve-p_idol-ttmr-000",
       "name": "只属于我的制作人",
       "description": "观看月村手毬的True End"
@@ -7103,17 +7653,17 @@
     {
       "id": "achieve-p_idol-ttmr-004",
       "name": "不要让我失望",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次B以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次B以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-005",
       "name": "两人的秘密",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次A以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次A以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-006",
       "name": "到最高的地方",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次S以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次S以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-007",
@@ -7133,7 +7683,7 @@
     {
       "id": "achieve-p_idol-ttmr-010",
       "name": "孤高的不服输",
-      "description": "月村手毬获得{threshold}粉丝"
+      "description": "月村手毬获得{threshold}名粉丝"
     },
     {
       "id": "achieve-p_idol-ttmr-011",
@@ -7143,7 +7693,7 @@
     {
       "id": "achieve-p_idol-ttmr-012",
       "name": "全身全灵",
-      "description": "在月村手毬的培育中强化技能卡{threshold}次"
+      "description": "在月村手毬的培育中强化{threshold}次技能卡"
     },
     {
       "id": "achieve-p_idol-ttmr-013",
@@ -7163,7 +7713,7 @@
     {
       "id": "achieve-p_idol-ttmr-016",
       "name": "超越任何天才",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次S+以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次S+以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-017",
@@ -7183,12 +7733,12 @@
     {
       "id": "achieve-p_idol-ttmr-020",
       "name": "终于，站在同样的高度上",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次SS以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次SS以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-021",
       "name": "我一定会证明给你看",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次SS+以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次SS+以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-022",
@@ -7198,17 +7748,17 @@
     {
       "id": "achieve-p_idol-ttmr-023",
       "name": "不安定的实力派",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次SSS以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次SSS以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-024",
       "name": "我要紧追不放！",
-      "description": "使用月村手毬通过最终考试并获得{threshold}次SSS+以上评价"
+      "description": "让月村手毬通过最终考试并获得{threshold}次SSS+以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-025",
       "name": "曾经憧憬的宝物",
-      "description": "使用月村手毬在H.I.F中通过最终考试并获得S4+以上评价"
+      "description": "让月村手毬在H.I.F中通过最终考试并获得S4+以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-026",
@@ -7218,7 +7768,7 @@
     {
       "id": "achieve-p_idol-ttmr-027",
       "name": "超越憧憬",
-      "description": "让月村手毬通过最终考试并获得{threshold}次S4以上的评价吧"
+      "description": "让月村手毬通过最终考试并获得{threshold}次S4以上的评价"
     },
     {
       "id": "achieve-p_idol-ttmr-030",
@@ -7264,6 +7814,46 @@
       "id": "achieve-p_idol-ttmr-039",
       "name": "让人跃跃欲试的较量",
       "description": "月村手毬挑战{threshold}次竞技场"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-001",
+      "name": "全力以赴，理所当然",
+      "description": "月村手毬在TOPS中突破{threshold}次区段"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-002",
+      "name": "能用的就用",
+      "description": "月村手毬在TOPS中使用{threshold}P点数"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-003",
+      "name": "永不满足的进取心",
+      "description": "月村手毬在TOPS中累计获得{threshold}张技能卡"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-004",
+      "name": "刷新最佳纪录",
+      "description": "月村手毬在TOPS中使用{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-005",
+      "name": "体力补给",
+      "description": "月村手毬在TOPS中使用{threshold}次P饮料"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-006",
+      "name": "全都想要的收藏",
+      "description": "月村手毬在TOPS中累计获得{threshold}个P道具"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-007",
+      "name": "手毬专属定制",
+      "description": "月村手毬在TOPS中自定义{threshold}次技能卡"
+    },
+    {
+      "id": "achieve-p_idol-ttmr-refine-008",
+      "name": "任务，完成",
+      "description": "月村手毬在TOPS中达成{threshold}个训练・考试中出现的任务"
     },
     {
       "id": "achievement_char_hume-024",

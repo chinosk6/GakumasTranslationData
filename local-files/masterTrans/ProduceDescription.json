@@ -317,7 +317,7 @@
     },
     {
       "id": "Label_ExamGimmickPlayCardLimit",
-      "name": "无法使用",
+      "name": "不可使用",
       "swapName": ""
     },
     {
@@ -662,8 +662,8 @@
     },
     {
       "id": "Label_PlayMovePositionTypeChange",
-      "name": "使用后移动终点变更",
-      "swapName": "使用后移动终点变更"
+      "name": "使用后变更移动终点",
+      "swapName": "使用后变更移动终点"
     },
     {
       "id": "Label_PlayTriggerChange",
@@ -757,23 +757,23 @@
     },
     {
       "id": "Label_StaminaConsumptionAddTurnAdd",
-      "name": "体耗翻倍值减少",
-      "swapName": "体耗翻倍值减少"
+      "name": "消耗体力增加回合数增加",
+      "swapName": "消耗体力增加回合数增加"
     },
     {
       "id": "Label_StaminaConsumptionAddTurnReduce",
-      "name": "体耗翻倍值增加",
-      "swapName": "体耗翻倍值增加"
+      "name": "消耗体力增加回合数减少",
+      "swapName": "消耗体力增加回合数减少"
     },
     {
       "id": "Label_StaminaConsumptionDownTurnAdd",
-      "name": "体耗减半值增加",
-      "swapName": "体耗减半值增加"
+      "name": "消耗体力减少回合数增加",
+      "swapName": "消耗体力减少回合数增加"
     },
     {
       "id": "Label_StaminaConsumptionDownTurnReduce",
-      "name": "体耗减半值减少",
-      "swapName": "体耗减半值减少"
+      "name": "消耗体力减少回合数减少",
+      "swapName": "消耗体力减少回合数减少"
     },
     {
       "id": "Label_Stance",

@@ -186,6 +186,12 @@
       "acquisitionRouteDescription": "活动模式的培育等方式"
     },
     {
+      "id": "item-coin-highscorerush-event-017",
+      "name": "星之闪耀",
+      "description": "可以在十王邦夫的偶像强化月～星光璀璨～(秦谷美铃/葛城莉莉娅)的活动扭蛋中使用的道具",
+      "acquisitionRouteDescription": "活动模式的培育等方式"
+    },
+    {
       "id": "item-common-idol_card-piece-r",
       "name": "R偶像的碎片",
       "description": "可以在R偶像才能开花中使用的道具",
@@ -319,14 +325,80 @@
     },
     {
       "id": "item-exchange-event-quiz-001-01-b",
-      "name": "Q1回答A「3,000万次」",
+      "name": "Q1回答B「3,000万次」",
       "description": "「自信满满☆年末初星问答！」Q1的答题道具\n题目：截止到2026/12/21直播时，包含选拔考试和正式比赛在内的H.I.F.的累计偶像培育挑战次数最接近哪一个？",
       "acquisitionRouteDescription": "兑换所"
     },
     {
       "id": "item-exchange-event-quiz-001-01-c",
-      "name": "Q1回答A「5,000万次」",
+      "name": "Q1回答C「5,000万次」",
       "description": "「自信满满☆年末初星问答！」Q1的答题道具\n题目：截止到2026/12/21直播时，包含选拔考试和正式比赛在内的H.I.F.的累计偶像培育挑战次数最接近哪一个？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-a",
+      "name": "Q2回答A「燕」",
+      "description": "「自信满满☆年末初星问答！」Q2的答题道具\n题目：在故事活动「年末的初星学园事件簿」中可获得的支援卡里登场的偶像是？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-b",
+      "name": "Q2回答B「手毬」",
+      "description": "「自信满满☆年末初星问答！」Q2的答题道具\n题目：在故事活动「年末的初星学园事件簿」中可获得的支援卡里登场的偶像是？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-c",
+      "name": "Q2回答C「琴音」",
+      "description": "「自信满满☆年末初星问答！」Q2的答题道具\n题目：在故事活动「年末的初星学园事件簿」中可获得的支援卡里登场的偶像是？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-02-d",
+      "name": "Q2回答D「星南」",
+      "description": "「自信满满☆年末初星问答！」Q2的答题道具\n题目：在故事活动「年末的初星学园事件簿」中可获得的支援卡里登场的偶像是？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-a",
+      "name": "Q3回答A「亥ッーー！」",
+      "description": "「自信满满☆年末初星问答！」Q3的答题道具\n题目：以下哪一句歌词会出现在下一期写真卡池的Live中？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-b",
+      "name": "Q3回答B「鐘が鳴ったらエンヤコラ」",
+      "description": "「自信满满☆年末初星问答！」Q3的答题道具\n题目：以下哪一句歌词会出现在下一期写真卡池的Live中？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-03-c",
+      "name": "Q3回答C「とにかく！縁起がイイ！」",
+      "description": "「自信满满☆年末初星问答！」Q3的答题道具\n题目：以下哪一句歌词会出现在下一期写真卡池的Live中？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-a",
+      "name": "Q4回答A「12次」",
+      "description": "「自信满满☆年末初星问答！」Q4的答题道具\n题目：在游戏内的Live「荆棘之路」中，一共唱了多少次「瞧好了(どや)」？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-b",
+      "name": "Q4回答B「16次」",
+      "description": "「自信满满☆年末初星问答！」Q4的答题道具\n题目：在游戏内的Live「荆棘之路」中，一共唱了多少次「瞧好了(どや)」？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-c",
+      "name": "Q4回答C「24次」",
+      "description": "「自信满满☆年末初星问答！」Q4的答题道具\n题目：在游戏内的Live「荆棘之路」中，一共唱了多少次「瞧好了(どや)」？",
+      "acquisitionRouteDescription": "兑换所"
+    },
+    {
+      "id": "item-exchange-event-quiz-001-04-d",
+      "name": "Q4回答D「32次」",
+      "description": "「自信满满☆年末初星问答！」Q4的答题道具\n题目：在游戏内的Live「荆棘之路」中，一共唱了多少次「瞧好了(どや)」？",
       "acquisitionRouteDescription": "兑换所"
     },
     {
@@ -529,6 +601,12 @@
     },
     {
       "id": "item-gashaticket-new-wednesday-26-1202-1",
+      "name": "学马星期三扭蛋票据",
+      "description": "可以在学马星期三扭蛋中使用的票据",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-new-wednesday-26-1216-1",
       "name": "学马星期三扭蛋票据",
       "description": "可以在学马星期三扭蛋中使用的票据",
       "acquisitionRouteDescription": ""
@@ -1392,6 +1470,12 @@
       "acquisitionRouteDescription": "扭蛋等方式"
     },
     {
+      "id": "item-piece-idol_hmsz-3-022",
+      "name": "[海奏摇篮曲]秦谷美铃的碎片",
+      "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
+      "acquisitionRouteDescription": "扭蛋等方式"
+    },
+    {
       "id": "item-piece-idol_hrnm-1-000",
       "name": "[学园生活]姬崎莉波的碎片",
       "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
@@ -1525,7 +1609,7 @@
     },
     {
       "id": "item-piece-idol_hski-3-011",
-      "name": "【樱花相册】花海咲季的碎片",
+      "name": "[樱花相册]花海咲季的碎片",
       "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
       "acquisitionRouteDescription": "扭蛋等方式"
     },
@@ -1795,7 +1879,7 @@
     },
     {
       "id": "item-piece-idol_kcna-3-019",
-      "name": "[仓本千奈]秦谷美铃的碎片",
+      "name": "[荆棘之路]仓本千奈的碎片",
       "description": "可以在培育用偶像的才能开花以及解锁中使用的道具",
       "acquisitionRouteDescription": "扭蛋等方式"
     },
@@ -2228,7 +2312,7 @@
     {
       "id": "item-produce_continue-1",
       "name": "再挑战票据",
-      "description": "可以在培育的再挑战时使用的票据",
+      "description": "可以在培育或TOPS的再挑战时使用的票据",
       "acquisitionRouteDescription": "AP兑换所等方式"
     },
     {
@@ -2266,6 +2350,30 @@
       "name": "自信满满☆年末初星问答！Q1答题券",
       "description": "可以在自信满满☆年末初星问答！Q1兑换所中兑换答题道具的道具",
       "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-02-event-001-exchange",
+      "name": "自信满满☆年末初星问答！Q2答题券",
+      "description": "可以在自信满满☆年末初星问答！Q2兑换所中兑换答题道具的道具",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-03-event-001-exchange",
+      "name": "自信满满☆年末初星问答！Q3答题券",
+      "description": "可以在自信满满☆年末初星问答！Q3兑换所中兑换答题道具的道具",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-quiz-04-event-001-exchange",
+      "name": "自信满满☆年末初星问答！Q4答题券",
+      "description": "可以在自信满满☆年末初星问答！Q4兑换所中兑换答题道具的道具",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-refine_global-001",
+      "name": "TOPS认定证书",
+      "description": "可以在TOPS兑换所中使用的道具",
+      "acquisitionRouteDescription": "TOPS任务"
     },
     {
       "id": "item-research-event-001",

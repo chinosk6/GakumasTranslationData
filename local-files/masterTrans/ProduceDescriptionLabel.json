@@ -1236,7 +1236,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "条件满足的时候，"
+          "text": "每次满足条件时，这张技能卡自身的性能会发生变化，直到"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -1256,7 +1256,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "结束为止，这个技能卡自身的性能将变化"
+          "text": "结束"
         }
       ],
       "name": "成长"
@@ -1436,7 +1436,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "由于技能卡或者干扰导致体力减少时，作为体力的替代进行消耗"
+          "text": "因技能卡或干扰而减少体力时，代替体力消耗"
         }
       ],
       "name": "元气"
@@ -1586,7 +1586,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "作为技能卡花费而消耗的强化状态的消耗量会有100%的增加"
+          "text": "用作技能卡花费的强化状态消耗量增加100%"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -1612,7 +1612,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "作为技能卡花费而消耗的强化状态的消耗量会有100%的增加"
+          "text": "用作技能卡花费的强化状态消耗量增加100%"
         }
       ],
       "name": "强化状态花费增加"
@@ -1874,7 +1874,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "复数次发动下次使用的目标技能卡的效果"
+          "text": "下次使用目标技能卡时，多次发动其效果"
         }
       ],
       "name": "技能卡追加发动"
@@ -2406,7 +2406,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "效果发动时存在"
+          "text": "效果发动时，已有的"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2700,7 +2700,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "回合结束时的"
+          "text": "回合结束时，若"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2720,7 +2720,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "在10以上的时候，下个回合开始时"
+          "text": "在10以上的时候，下回合开始时消耗10"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2740,7 +2740,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "消耗10，指针会"
+          "text": "，并将指针变更为"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2760,7 +2760,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "变更"
+          "text": "状态"
         }
       ],
       "name": "全力值"
@@ -2950,7 +2950,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "中的技能卡会"
+          "text": "中"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -2970,7 +2970,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "的时候，"
+          "text": "技能卡的时候，会以"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -3368,7 +3368,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "无法使用技能卡"
+          "text": "不可使用技能卡"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -3558,7 +3558,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "手牌减少每增加1点，回合开始时抽取的技能卡会有1张减少"
+          "text": "手牌减少每增加1点，回合开始时抽取的技能卡减少1张"
         }
       ],
       "name": "手牌减少"
@@ -3620,7 +3620,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "肌肉痛每增加1点，回合开始时体力会有1点减少"
+          "text": "肌肉痛每增加1点，回合开始时体力减少1点"
         }
       ],
       "name": "疲劳"
@@ -5005,7 +5005,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "的时候，所有的技能卡的"
+          "text": "的时候，所有技能卡的"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -5321,7 +5321,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "的时候，所有的技能卡的"
+          "text": "的时候，所有技能卡的"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceCardGrowEffectType",
@@ -5825,7 +5825,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "这个回合，技能卡可以追加使用"
+          "text": "本回合，技能卡可以追加使用"
         }
       ],
       "name": "技能卡使用数追加"
@@ -6331,7 +6331,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "回合结束时发生的，"
+          "text": "回合结束时，"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -6371,7 +6371,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "上升的次数将会增加"
+          "text": "上升次数增加"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -6417,7 +6417,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "回合结束时发生的，"
+          "text": "回合结束时，"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7163,7 +7163,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "是，在"
+          "text": "仅在"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7183,7 +7183,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "中，仅限第一次使用自身时发动的效果\n在之后的本次"
+          "text": "中首次使用这张技能卡时发动\n此后的"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -7203,7 +7203,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "中，当满足指定条件时，每回合1次为限，自身会再次使用（不消耗技能卡花费值）"
+          "text": "中，满足指定条件时会再次使用这张技能卡，每回合限1次（不消耗技能卡花费值）"
         }
       ],
       "name": "再演"
@@ -7275,7 +7275,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "回合结束时，每有1点高扬"
+          "text": "回合结束时，高扬每有1点，"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -7295,7 +7295,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "就1点增加。体力减少时，高扬减少1点"
+          "text": "就增加1点。体力减少时，高扬减少1点"
         }
       ],
       "name": "高扬"
@@ -7505,6 +7505,42 @@
       "name": "开始时手牌效果赋予"
     },
     {
+      "id": "Label_IsEndTurnLost",
+      "produceDescriptions": [
+        {
+          "produceDescriptionType": "ProduceDescriptionType_PlainText",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_Unknown",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "回合结束时，若在手牌中，移至除外，直至本次"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_Unknown",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "Convert_002",
+          "text": "训练"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_PlainText",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_Unknown",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "结束"
+        }
+      ],
+      "name": "自动除外"
+    },
+    {
       "id": "Label_LessonAdd",
       "produceDescriptions": [
         {
@@ -7610,6 +7646,16 @@
       "id": "Label_LessonBuffAdd",
       "produceDescriptions": [
         {
+          "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_ExamLessonBuff",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "集中"
+        },
+        {
           "produceDescriptionType": "ProduceDescriptionType_PlainText",
           "examDescriptionType": "ExamDescriptionType_Unknown",
           "examEffectType": "ProduceExamEffectType_Unknown",
@@ -7617,7 +7663,67 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "集中增加值会增加"
+          "text": "增加值会增加\n"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_ExamLessonBuff",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "集中"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_PlainText",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_Unknown",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "没有增加效果的技能卡不会被影响\n"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_ExamEffectTimer",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "预约发动"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_PlainText",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_Unknown",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "与"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_ExamStatusEnchant",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "持续效果"
+        },
+        {
+          "produceDescriptionType": "ProduceDescriptionType_PlainText",
+          "examDescriptionType": "ExamDescriptionType_Unknown",
+          "examEffectType": "ProduceExamEffectType_Unknown",
+          "produceCardCategory": "ProduceCardCategory_Unknown",
+          "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+          "produceStepType": "ProduceStepType_Unknown",
+          "targetId": "",
+          "text": "不会被影响"
         }
       ],
       "name": "集中值增加"
@@ -7955,7 +8061,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "回合结束为止强化"
+          "text": "强化至回合结束"
         }
       ],
       "name": "暂时强化"
@@ -8018,7 +8124,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "不能复数持有，不能额外获取或复制"
+          "text": "不能同时持有多个，也不能额外获取或复制"
         }
       ],
       "name": "不可重复"
@@ -8150,10 +8256,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "使用后变更移动到的地方"
+          "text": "使用后变更移动终点"
         }
       ],
-      "name": "使用后变更移动到的地方"
+      "name": "使用后变更移动终点"
     },
     {
       "id": "Label_PlayTriggerChange",
@@ -8182,7 +8288,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "将技能卡变为另一张技能卡，培育结束为止追加进牌组中（强化阶段也一并继承）"
+          "text": "将技能卡变为另一张技能卡，加入牌组中直至培育结束（强化阶段也一并继承）"
         }
       ],
       "name": "变换"
@@ -8198,7 +8304,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "选择一张技能卡变为另一张技能卡，培育结束为止追加进牌组中（强化阶段也一并继承）"
+          "text": "将技能卡变为所选择的另一张技能卡，加入牌组中直至培育结束（强化阶段也一并继承）"
         }
       ],
       "name": "选择并变换"
@@ -8214,7 +8320,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "技能卡在培育结束为止从牌组中删除"
+          "text": "将技能卡从牌组中删除，直至培育结束"
         }
       ],
       "name": "删除"
@@ -8230,7 +8336,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "技能卡复制后，培育结束为止追加进牌组中"
+          "text": "复制技能卡并加入牌组中，直至培育结束"
         }
       ],
       "name": "复制"
@@ -8246,7 +8352,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "对除去以后的技能卡，培育结束为止都不会再登场"
+          "text": "除去的技能卡在培育结束前不会再次登场"
         }
       ],
       "name": "除去技能卡"
@@ -8272,7 +8378,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "结束为止，技能卡的性能会进行变化\n没有目标效果的技能卡不会被影响"
+          "text": "结束为止，技能卡的性能会发生变化\n不影响没有目标效果的技能卡"
         }
       ],
       "name": "[成长辅助]"
@@ -8298,7 +8404,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "中只能使用1次，直到这个"
+          "text": "中使用1次后，移至除外，直至本次"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -8318,7 +8424,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "结束为止，向除外移动"
+          "text": "结束"
         }
       ],
       "name": "训练中仅限1次"
@@ -8400,7 +8506,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "技能卡在培育结束为止强化"
+          "text": "将技能卡强化至培育结束"
         }
       ],
       "name": "强化"
@@ -9003,10 +9109,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "消耗体力会增加，但增加的增加值会减少"
+          "text": "消耗体力增加的持续回合数增加"
         }
       ],
-      "name": "消耗体力增加值减少"
+      "name": "消耗体力增加回合数增加"
     },
     {
       "id": "Label_StaminaConsumptionAddTurnReduce",
@@ -9019,10 +9125,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "消耗体力会增加，且增加的增加值会增加"
+          "text": "消耗体力增加的持续回合数减少"
         }
       ],
-      "name": "消耗体力增加值增加"
+      "name": "消耗体力增加回合数减少"
     },
     {
       "id": "Label_StaminaConsumptionDownTurnAdd",
@@ -9035,10 +9141,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "消耗体力会减少，且减少的增加值会增加"
+          "text": "消耗体力减少的持续回合数增加"
         }
       ],
-      "name": "消耗体力减少值增加"
+      "name": "消耗体力减少回合数增加"
     },
     {
       "id": "Label_StaminaConsumptionDownTurnReduce",
@@ -9051,10 +9157,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "消耗体力会减少，但减少的增加值会减少"
+          "text": "消耗体力减少的持续回合数减少"
         }
       ],
-      "name": "消耗体力减少值减少"
+      "name": "消耗体力减少回合数减少"
     },
     {
       "id": "Label_Stance",
@@ -9264,7 +9370,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "使用不可等，"
+          "text": "因不可使用等原因而妨碍"
         },
         {
           "produceDescriptionType": "ProduceDescriptionType_ProduceDescriptionName",
@@ -9284,7 +9390,7 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "会被妨碍的技能卡"
+          "text": "的技能卡"
         }
       ],
       "name": "干扰卡"

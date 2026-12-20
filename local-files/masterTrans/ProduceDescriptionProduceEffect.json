@@ -372,6 +372,18 @@
     {
       "type": "ProduceEffectType_ShopProduceCardPriceDiscountMultiplePermanent",
       "name": "咨询的购买技能卡折扣"
+    },
+    {
+      "type": "ProduceEffectType_VocalPermilAddition",
+      "name": "歌唱得分倍率上升"
+    },
+    {
+      "type": "ProduceEffectType_DancePermilAddition",
+      "name": "舞蹈得分倍率上升"
+    },
+    {
+      "type": "ProduceEffectType_VisualPermilAddition",
+      "name": "视觉得分倍率上升"
     }
   ]
 }
