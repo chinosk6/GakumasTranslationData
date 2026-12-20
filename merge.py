@@ -1,5 +1,6 @@
 import os, json, shutil
 import posixpath
+import subprocess
 
 from merge_utils import (
     merge_translated_csv_into_txt,
@@ -69,6 +70,41 @@ def merge_translation_files(raw_folder: str, translation_folder: str, pretransla
         f"{error_count} error(s)."
     )
 
+def copy_description_order(master_root, local_files):
+    # The generated configuration belongs beside masterTrans, outside the table glob.
+    order = os.path.join(master_root, "gakumas-local", "local-files", "descriptionOrder.json")
+    target = os.path.join(local_files, "descriptionOrder.json")
+    if os.path.isfile(order):
+        shutil.copyfile(order, target)
+        print(f"Copied {order} to {target}")
+    elif os.path.isfile(target):
+        print(f"No upstream descriptionOrder.json. Packaging existing {target}.")
+    else:
+        print("No descriptionOrder.json in this Master revision or local-files.")
+
+
+def package_master(master_root, local_files):
+    source = os.path.join(master_root, "data")
+    target = os.path.join(local_files, "masterTrans")
+    upstream_order = os.path.join(master_root, "gakumas-local", "local-files", "descriptionOrder.json")
+    # A release can include a newer Master snapshot before its upstream PR lands.
+    # A story-only CI update must not replace that snapshot with the old submodule.
+    if (os.environ.get("GITHUB_ACTIONS") == "true"
+            and os.path.isfile(os.path.join(local_files, "descriptionOrder.json"))
+            and not os.path.isfile(upstream_order) and os.path.isdir(target)):
+        changed = subprocess.check_output(
+            ["git", "diff", "--name-only", "HEAD", "--", master_root]
+        )
+        if not changed.strip():
+            print("Master submodule unchanged. Packaging the tracked masterTrans and descriptionOrder.json.")
+            return
+
+    if os.path.exists(target):
+        shutil.rmtree(target)
+    shutil.copytree(source, target)
+    copy_description_order(master_root, local_files)
+
+
 if __name__ == "__main__":
     raw_folder = "./raw"
     translation_folder = "./gakuen-adapted-translation-data"
@@ -76,8 +112,6 @@ if __name__ == "__main__":
     generic_translation_source_folder = "./gakumas-generic-strings-translation/translated"
     generic_translation_dest_folder = "./local-files/genericTrans"
     resource_folder = "./local-files/resource"
-    master_translation_source_folder = "./gakumas-master-translation/data"
-    master_translation_dest_folder = "./local-files/masterTrans"
 
     merge_translation_files(raw_folder, translation_folder, pretranslation_folder, resource_folder)
     shutil.copy(
@@ -88,6 +122,4 @@ if __name__ == "__main__":
         shutil.rmtree(generic_translation_dest_folder)
     shutil.copytree(generic_translation_source_folder, generic_translation_dest_folder)
 
-    if os.path.exists(master_translation_dest_folder):
-        shutil.rmtree(master_translation_dest_folder)
-    shutil.copytree(master_translation_source_folder, master_translation_dest_folder)
+    package_master("./gakumas-master-translation", "./local-files")

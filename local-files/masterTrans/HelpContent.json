@@ -621,9 +621,21 @@
     },
     {
       "helpCategoryId": "help-lesson",
+      "id": "lesson-cardstatusenchant",
+      "order": 22,
+      "name": "成长"
+    },
+    {
+      "helpCategoryId": "help-lesson",
       "id": "lesson-effect",
       "order": 12,
       "name": "产生的效果"
+    },
+    {
+      "helpCategoryId": "help-lesson",
+      "id": "lesson-examstatusenchant",
+      "order": 21,
+      "name": "持续效果"
     },
     {
       "helpCategoryId": "help-lesson",
@@ -1440,6 +1452,72 @@
       "id": "producer-ranking-season",
       "order": 2,
       "name": "赛季"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine",
+      "order": 1,
+      "name": "什么是TOPS"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-approach",
+      "order": 5,
+      "name": "TOPS的流程"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-details",
+      "order": 2,
+      "name": "关于举办安排"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-exam",
+      "order": 7,
+      "name": "考试（TOPS）"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-lesson",
+      "order": 6,
+      "name": "训练（TOPS）"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-main-memory",
+      "order": 3,
+      "name": "主回忆编成"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-mission",
+      "order": 10,
+      "name": "TOPS任务"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-others",
+      "order": 11,
+      "name": "其他"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-ranking-class",
+      "order": 9,
+      "name": "等级与排行榜"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-retry",
+      "order": 8,
+      "name": "关于再挑战"
+    },
+    {
+      "helpCategoryId": "help-refine",
+      "id": "refine-sub-memory",
+      "order": 4,
+      "name": "副回忆编成"
     },
     {
       "helpCategoryId": "help-research-event",

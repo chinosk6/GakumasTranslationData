@@ -137,22 +137,22 @@
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnAdd",
-      "name": "体耗减半值增加",
+      "name": "消耗体力减少回合数增加",
       "produceCardCustomizeTemplate": "体耗减半+"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnReduce",
-      "name": "体耗减半值减少",
+      "name": "消耗体力减少回合数减少",
       "produceCardCustomizeTemplate": "体耗减半-"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnAdd",
-      "name": "体耗翻倍值减少",
+      "name": "消耗体力增加回合数增加",
       "produceCardCustomizeTemplate": "体耗翻倍+"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnReduce",
-      "name": "体耗翻倍值增加",
+      "name": "消耗体力增加回合数减少",
       "produceCardCustomizeTemplate": "体耗翻倍-"
     },
     {
@@ -187,8 +187,8 @@
     },
     {
       "type": "ProduceCardGrowEffectType_PlayMovePositionTypeChange",
-      "name": "使用后移动终点变更",
-      "produceCardCustomizeTemplate": "移动终点变更"
+      "name": "使用后变更移动终点",
+      "produceCardCustomizeTemplate": "变更移动终点"
     },
     {
       "type": "ProduceCardGrowEffectType_InitialAdd",
