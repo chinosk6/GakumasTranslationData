@@ -8352,10 +8352,10 @@
           "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
           "produceStepType": "ProduceStepType_Unknown",
           "targetId": "",
-          "text": "除去的技能卡在培育结束前不会再次登场"
+          "text": "移除的技能卡在培育结束前不会再次登场"
         }
       ],
-      "name": "除去技能卡"
+      "name": "移除技能卡"
     },
     {
       "id": "Label_ProduceCardGrowEffect",

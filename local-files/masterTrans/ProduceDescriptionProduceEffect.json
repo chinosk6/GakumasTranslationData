@@ -159,7 +159,7 @@
     },
     {
       "type": "ProduceEffectType_ProducePointAddition",
-      "name": "P点数获得"
+      "name": "获得P点数"
     },
     {
       "type": "ProduceEffectType_ProducePointGetDisable",
@@ -175,11 +175,11 @@
     },
     {
       "type": "ProduceEffectType_ProduceReward",
-      "name": "获得报酬"
+      "name": "获得奖励"
     },
     {
       "type": "ProduceEffectType_ProduceRewardSet",
-      "name": "获得报酬"
+      "name": "获得奖励"
     },
     {
       "type": "ProduceEffectType_AuditionParameterBonusMultiple",
@@ -211,11 +211,11 @@
     },
     {
       "type": "ProduceEffectType_LessonPresentProduceCardRewardCountUp",
-      "name": "训练报酬中技能卡选项增加"
+      "name": "训练奖励中技能卡选项增加"
     },
     {
       "type": "ProduceEffectType_LessonPresentProduceCardRewardCountDown",
-      "name": "训练报酬中技能卡选项减少"
+      "name": "训练奖励中技能卡选项减少"
     },
     {
       "type": "ProduceEffectType_ShopPriceDiscountMultiple",
@@ -271,7 +271,7 @@
     },
     {
       "type": "ProduceEffectType_LessonPresentProducePointUp",
-      "name": "训练报酬的P点数获得量增加"
+      "name": "训练奖励的P点数获得量增加"
     },
     {
       "type": "ProduceEffectType_SupportCardProduceCardUpgradeProbabilityUp",
@@ -347,7 +347,7 @@
     },
     {
       "type": "ProduceEffectType_ProduceCardExcludeCountUp",
-      "name": "除去技能卡"
+      "name": "移除技能卡"
     },
     {
       "type": "ProduceEffectType_AuditionNpcWeaken",
@@ -359,7 +359,7 @@
     },
     {
       "type": "ProduceEffectType_StarAddition",
-      "name": "星耀值获得"
+      "name": "获得星耀值"
     },
     {
       "type": "ProduceEffectType_ProduceCardChangeSelect",

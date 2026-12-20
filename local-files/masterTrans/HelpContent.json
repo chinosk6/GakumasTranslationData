@@ -41,7 +41,7 @@
       "helpCategoryId": "help-box-gasha-event",
       "id": "box-gasha-event-bonus",
       "order": 3,
-      "name": "活动奖励"
+      "name": "活动加成"
     },
     {
       "helpCategoryId": "help-box-gasha-event",
@@ -65,7 +65,7 @@
       "helpCategoryId": "help-box-gasha-event",
       "id": "box-gasha-event-idol",
       "order": 2,
-      "name": "活动报酬加成的培育用偶像"
+      "name": "作为活动奖励的培育用偶像"
     },
     {
       "helpCategoryId": "help-box-gasha-event",
@@ -83,7 +83,7 @@
       "helpCategoryId": "help-character-introduction-event",
       "id": "help-character-introduction-event-bonus",
       "order": 4,
-      "name": "活动奖励"
+      "name": "活动加成"
     },
     {
       "helpCategoryId": "help-character-introduction-event",
@@ -113,7 +113,7 @@
       "helpCategoryId": "help-character-introduction-event",
       "id": "help-character-introduction-event-point",
       "order": 5,
-      "name": "累计活动Pt报酬"
+      "name": "累计活动Pt奖励"
     },
     {
       "helpCategoryId": "help-character-introduction-event",
@@ -155,7 +155,7 @@
       "helpCategoryId": "help-circle-battle-event",
       "id": "circle-battle-event-reward",
       "order": 4,
-      "name": "活动报酬"
+      "name": "活动奖励"
     },
     {
       "helpCategoryId": "help-circle-battle-event",
@@ -407,7 +407,7 @@
       "helpCategoryId": "help-highscore",
       "id": "highscore-score_reward",
       "order": 3,
-      "name": "高分达成报酬"
+      "name": "高分达成奖励"
     },
     {
       "helpCategoryId": "help-highscorerush",
@@ -455,7 +455,7 @@
       "helpCategoryId": "help-highscorerush",
       "id": "highscorerush-score-reward",
       "order": 5,
-      "name": "高分达成报酬"
+      "name": "高分达成奖励"
     },
     {
       "helpCategoryId": "help-home",
@@ -479,7 +479,7 @@
       "helpCategoryId": "help-home",
       "id": "home-home-character-change",
       "order": 7,
-      "name": "设置主页偶像"
+      "name": "主页偶像设置"
     },
     {
       "helpCategoryId": "help-home",
@@ -587,7 +587,7 @@
       "helpCategoryId": "help-idol",
       "id": "idol-true-end-bonus",
       "order": 58,
-      "name": "True End奖励"
+      "name": "True End加成"
     },
     {
       "helpCategoryId": "help-idol",
@@ -731,7 +731,7 @@
       "helpCategoryId": "help-livetour-event",
       "id": "tour-event-bonus",
       "order": 2,
-      "name": "活动奖励"
+      "name": "活动加成"
     },
     {
       "helpCategoryId": "help-livetour-event",
@@ -749,7 +749,7 @@
       "helpCategoryId": "help-livetour-event",
       "id": "tour-idol",
       "order": 5,
-      "name": "活动报酬加成的培育用偶像"
+      "name": "作为活动奖励的培育用偶像"
     },
     {
       "helpCategoryId": "help-livetour-event",
@@ -761,7 +761,7 @@
       "helpCategoryId": "help-livetour-event",
       "id": "tour-reward",
       "order": 7,
-      "name": "活动报酬"
+      "name": "活动奖励"
     },
     {
       "helpCategoryId": "help-livetour-event",
@@ -797,7 +797,7 @@
       "helpCategoryId": "help-main-story-event",
       "id": "help-main-story-event-bonus",
       "order": 4,
-      "name": "活动奖励"
+      "name": "活动加成"
     },
     {
       "helpCategoryId": "help-main-story-event",
@@ -827,7 +827,7 @@
       "helpCategoryId": "help-main-story-event",
       "id": "help-main-story-event-point",
       "order": 5,
-      "name": "累计活动Pt报酬"
+      "name": "累计活动Pt奖励"
     },
     {
       "helpCategoryId": "help-main-story-event",
@@ -887,7 +887,7 @@
       "helpCategoryId": "help-memory",
       "id": "memory-memory-review",
       "order": 7,
-      "name": "培育回忆"
+      "name": "培育回顾"
     },
     {
       "helpCategoryId": "help-menu",
@@ -929,7 +929,7 @@
       "helpCategoryId": "help-menu",
       "id": "menu-item",
       "order": 5,
-      "name": "物品"
+      "name": "持有物"
     },
     {
       "helpCategoryId": "help-menu",
@@ -1145,7 +1145,7 @@
       "helpCategoryId": "help-produce",
       "id": "produce-costume-choice",
       "order": 3,
-      "name": "选择服装"
+      "name": "服装选择"
     },
     {
       "helpCategoryId": "help-produce",
@@ -1523,7 +1523,7 @@
       "helpCategoryId": "help-research-event",
       "id": "research-event-bonus",
       "order": 6,
-      "name": "活动奖励"
+      "name": "活动加成"
     },
     {
       "helpCategoryId": "help-research-event",
@@ -1535,7 +1535,7 @@
       "helpCategoryId": "help-research-event",
       "id": "research-event-event-point",
       "order": 4,
-      "name": "累计活动Pt报酬"
+      "name": "累计活动Pt奖励"
     },
     {
       "helpCategoryId": "help-research-event",
@@ -1661,7 +1661,7 @@
       "helpCategoryId": "help-story-event",
       "id": "story-event-event-point",
       "order": 3,
-      "name": "累计活动Pt报酬"
+      "name": "累计活动Pt奖励"
     },
     {
       "helpCategoryId": "help-story-event",
@@ -1673,7 +1673,7 @@
       "helpCategoryId": "help-story-event",
       "id": "story-event-event-story-bonus",
       "order": 2,
-      "name": "活动奖励"
+      "name": "活动加成"
     },
     {
       "helpCategoryId": "help-story-event",
@@ -1709,7 +1709,7 @@
       "helpCategoryId": "help-support",
       "id": "support-support-bonus",
       "order": 9,
-      "name": "支援卡奖励"
+      "name": "支援卡加成"
     },
     {
       "helpCategoryId": "help-support",
@@ -1805,7 +1805,7 @@
       "helpCategoryId": "help-unit-story-event",
       "id": "unit-story-event-event-point",
       "order": 3,
-      "name": "累计活动Pt报酬"
+      "name": "累计活动Pt奖励"
     },
     {
       "helpCategoryId": "help-unit-story-event",
@@ -1817,7 +1817,7 @@
       "helpCategoryId": "help-unit-story-event",
       "id": "unit-story-event-event-story-bonus",
       "order": 2,
-      "name": "活动奖励"
+      "name": "活动加成"
     },
     {
       "helpCategoryId": "help-unit-story-event",
