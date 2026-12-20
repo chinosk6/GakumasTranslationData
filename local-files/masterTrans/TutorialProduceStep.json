@@ -4,8 +4,7 @@
       "tutorialType",
       "stepNumber",
       "tutorialStep",
-      "stepType",
-      "idolCardId"
+      "stepType"
     ]
   },
   "data": [
@@ -14,7 +13,6 @@
       "stepNumber": 1,
       "tutorialStep": 5,
       "stepType": "ProduceStepType_LessonVisualNormal",
-      "idolCardId": "i_card-fktn-1-000",
       "name": "视觉训练"
     },
     {
@@ -22,7 +20,6 @@
       "stepNumber": 2,
       "tutorialStep": 8,
       "stepType": "ProduceStepType_LessonDanceNormal",
-      "idolCardId": "i_card-fktn-1-000",
       "name": "舞蹈训练"
     },
     {
@@ -30,7 +27,6 @@
       "stepNumber": 3,
       "tutorialStep": 10,
       "stepType": "ProduceStepType_Refresh",
-      "idolCardId": "i_card-fktn-1-000",
       "name": "休息"
     },
     {
@@ -38,7 +34,6 @@
       "stepNumber": 4,
       "tutorialStep": 12,
       "stepType": "ProduceStepType_AuditionFinal",
-      "idolCardId": "i_card-fktn-1-000",
       "name": "最终考试"
     },
     {
@@ -46,7 +41,6 @@
       "stepNumber": 1,
       "tutorialStep": 5,
       "stepType": "ProduceStepType_LessonDanceNormal",
-      "idolCardId": "i_card-hski-1-000",
       "name": "舞蹈训练"
     },
     {
@@ -54,7 +48,6 @@
       "stepNumber": 2,
       "tutorialStep": 8,
       "stepType": "ProduceStepType_LessonVisualNormal",
-      "idolCardId": "i_card-hski-1-000",
       "name": "视觉训练"
     },
     {
@@ -62,7 +55,6 @@
       "stepNumber": 3,
       "tutorialStep": 10,
       "stepType": "ProduceStepType_Refresh",
-      "idolCardId": "i_card-hski-1-000",
       "name": "休息"
     },
     {
@@ -70,7 +62,6 @@
       "stepNumber": 4,
       "tutorialStep": 12,
       "stepType": "ProduceStepType_AuditionFinal",
-      "idolCardId": "i_card-hski-1-000",
       "name": "最终考试"
     },
     {
@@ -78,7 +69,6 @@
       "stepNumber": 1,
       "tutorialStep": 5,
       "stepType": "ProduceStepType_LessonDanceNormal",
-      "idolCardId": "i_card-ttmr-1-000",
       "name": "舞蹈训练"
     },
     {
@@ -86,7 +76,6 @@
       "stepNumber": 2,
       "tutorialStep": 8,
       "stepType": "ProduceStepType_LessonVocalNormal",
-      "idolCardId": "i_card-ttmr-1-000",
       "name": "歌唱训练"
     },
     {
@@ -94,7 +83,6 @@
       "stepNumber": 3,
       "tutorialStep": 10,
       "stepType": "ProduceStepType_Refresh",
-      "idolCardId": "i_card-ttmr-1-000",
       "name": "休息"
     },
     {
@@ -102,7 +90,6 @@
       "stepNumber": 4,
       "tutorialStep": 12,
       "stepType": "ProduceStepType_AuditionFinal",
-      "idolCardId": "i_card-ttmr-1-000",
       "name": "最终考试"
     }
   ]
