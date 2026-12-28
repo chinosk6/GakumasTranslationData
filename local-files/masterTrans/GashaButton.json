@@ -79,6 +79,24 @@
       "bottomAppealText": "剩余{0}次"
     },
     {
+      "id": "gasha_button_01120-select-pickup-001",
+      "order": 1,
+      "name": "有偿10连扭蛋",
+      "description": "有偿10连扭蛋",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": "剩余{0}次"
+    },
+    {
+      "id": "gasha_button_01120-ssr-50-001",
+      "order": 1,
+      "name": "抽取1次",
+      "description": "有偿1次扭蛋",
+      "appealText": "仅限1次",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_button_animate-ssr-00630",
       "order": 1,
       "name": "有偿10连扭蛋",
@@ -655,6 +673,15 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha_button-01120-wednesday-001-ticket-01",
+      "order": 1,
+      "name": "用票据抽取",
+      "description": "用票据抽取",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_button-640-fes",
       "order": 1,
       "name": "5连扭蛋",
@@ -674,6 +701,15 @@
     },
     {
       "id": "gasha_button-continuous-002",
+      "order": 2,
+      "name": "用道具抽取",
+      "description": "扭蛋随心抽",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha_button-continuous-003",
       "order": 2,
       "name": "用道具抽取",
       "description": "扭蛋随心抽",
@@ -1078,6 +1114,15 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha_ticket_ssr_button-13",
+      "order": 1,
+      "name": "用新春纪念SSR必得扭蛋票据抽取",
+      "description": "SSR必得单抽",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha_ticket_ssr_button-5",
       "order": 1,
       "name": "用1.5th Anniversary纪念SSR必得扭蛋票据抽取",
@@ -1123,10 +1168,28 @@
       "bottomAppealText": ""
     },
     {
+      "id": "gasha-ticket-ssr-idol-livetour_button-01",
+      "order": 1,
+      "name": "用巡演限定 SSR P偶像必得扭蛋票据抽取",
+      "description": "巡演限定SSR偶像必得单抽",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
       "id": "gasha-ticket-ssr-idol-seasons_button-01",
       "order": 1,
       "name": "用季节限定 SSR P偶像必得扭蛋票据抽取",
       "description": "季节限定SSR偶像必得单抽",
+      "appealText": "",
+      "highAppealText": "",
+      "bottomAppealText": ""
+    },
+    {
+      "id": "gasha-ticket-ssr-support-livetour_button-01",
+      "order": 1,
+      "name": "用巡演限定 SSR 支援卡必得扭蛋票据抽取",
+      "description": "巡演限定SSR支援卡必得单抽",
       "appealText": "",
       "highAppealText": "",
       "bottomAppealText": ""

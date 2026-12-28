@@ -1862,12 +1862,20 @@
       "name": "去抽取{threshold}次360°Live追加纪念！最多100连无料扭蛋吧"
     },
     {
+      "id": "hidden_mission-view-gasha-01120-select-pickup-001",
+      "name": "去抽取{threshold}次TVCM放映纪念STEP3自选PICK UP必得扭蛋吧"
+    },
+    {
       "id": "hidden_mission-view-gasha-200limit-select-pickup-001",
       "name": "去抽取{threshold}次Story of Re;IRIS放映纪念SSR1.5倍自选PICK UP扭蛋吧"
     },
     {
       "id": "hidden_mission-view-gasha-200limit-select-pickup-002",
       "name": "去抽取{threshold}次SSR1.5倍！200连限定支援卡自选PICK UP扭蛋吧"
+    },
+    {
+      "id": "hidden_mission-view-gasha-200limit-select-pickup-003",
+      "name": "去抽取{threshold}次新春纪念！SSR1.5倍！组合限定自选PICK UP扭蛋吧"
     },
     {
       "id": "limited-time-mission-001-mission_1",
@@ -7634,6 +7642,30 @@
       "name": "完成{threshold}次SP训练吧"
     },
     {
+      "id": "mission-story-event-032-mission_1",
+      "name": "登录{threshold}天吧"
+    },
+    {
+      "id": "mission-story-event-032-mission_2",
+      "name": "通过{threshold}次最终考试吧"
+    },
+    {
+      "id": "mission-story-event-032-mission_3",
+      "name": "累计获得{threshold}的培育评价吧"
+    },
+    {
+      "id": "mission-story-event-032-mission_4",
+      "name": "在培育的咨询中兑换{threshold}次吧"
+    },
+    {
+      "id": "mission-story-event-032-mission_5",
+      "name": "使用{threshold}次P饮料吧"
+    },
+    {
+      "id": "mission-story-event-032-mission_6",
+      "name": "完成{threshold}次SP训练吧"
+    },
+    {
       "id": "mission-tour-event-001-mission_1",
       "name": "登录{threshold}天吧"
     },
@@ -8426,6 +8458,42 @@
       "name": "完成{threshold}次筱泽广的培育吧"
     },
     {
+      "id": "panel_mission-event-014-mission_1",
+      "name": "通过{threshold}次最终考试吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_2",
+      "name": "回收金币吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_3",
+      "name": "登录{threshold}天吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_4",
+      "name": "开始{threshold}次工作吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_5",
+      "name": "通过{threshold}次最终考试吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_6",
+      "name": "在金币兑换所中兑换{threshold}次吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_7",
+      "name": "去抽取{threshold}次硬币扭蛋吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_8",
+      "name": "去挑战{threshold}次竞技场吧"
+    },
+    {
+      "id": "panel_mission-event-014-mission_9",
+      "name": "通过{threshold}次最终考试吧"
+    },
+    {
       "id": "panel_mission-event-niv-mission_1",
       "name": "以B+以上得分通过{threshold}次最终考试吧"
     },
@@ -9036,6 +9104,30 @@
     {
       "id": "achieve-i_card-fktn-3-016-06",
       "name": "【全力以赴！】藤田琴音的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-01",
+      "name": "【荆棘之路】藤田琴音的培育中通过最终考试"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-02",
+      "name": "【荆棘之路】藤田琴音的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-03",
+      "name": "【荆棘之路】藤田琴音的培育中获得{threshold}次A+以上的评价"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-04",
+      "name": "【荆棘之路】藤田琴音的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-05",
+      "name": "【荆棘之路】藤田琴音的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-fktn-3-018-06",
+      "name": "【荆棘之路】藤田琴音的特训阶段提升至{threshold}级"
     },
     {
       "id": "achieve-i_card-fktn-3-019-01",
@@ -10116,6 +10208,30 @@
     {
       "id": "achieve-i_card-hume-3-018-06",
       "name": "【GO MY WAY!!】花海佑芽的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-01",
+      "name": "【荆棘之路】花海佑芽的培育中通过最终考试"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-02",
+      "name": "【荆棘之路】花海佑芽的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-03",
+      "name": "【荆棘之路】花海佑芽的培育中获得{threshold}次A+以上的评价"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-04",
+      "name": "【荆棘之路】花海佑芽的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-05",
+      "name": "【荆棘之路】花海佑芽的特训阶段提升至{threshold}级"
+    },
+    {
+      "id": "achieve-i_card-hume-3-020-06",
+      "name": "【荆棘之路】花海佑芽的特训阶段提升至{threshold}级"
     },
     {
       "id": "achieve-i_card-hume-3-022-01",
